@@ -1,13 +1,12 @@
 {
-  "version": "0.9.2",
+  "version": "0.9.2-preview",
   "date": "2026-12-05",
-  "updatelog": "2026.12.06——0.9.2-preview
------------------------------------ 
+  "updatelog": "
 1、【优化完善】进一步完善软件功能，修复若干软件bug。",
-  "download_url": "https://github.com/",
-  "publish_url": "https://www.52pojie.cn/",
-  "file_hash": "ffff",
-  "package_size": 418545846,
+  "download_url": "https://www.52pojie.cn/thread-2141324-1-1.html",
+  "publish_url": "https://www.52pojie.cn/thread-2141324-1-1.html",
+  "file_hash": "C19B05EA76D9B72A62EB37F0048C951934AE0206",
+  "package_size": 12979458,
   "mandatory": false,
   "min_os_version": "6.1" 
 }
